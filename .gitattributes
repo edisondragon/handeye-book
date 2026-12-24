@@ -1,0 +1,9 @@
+# 全书所有文本文件都是 LF 写的，禁止 Git 在检出时改成 CRLF，
+# 否则「跑完你应该看到的数」的逐行比对会因为行尾变化而失败。
+* text=auto eol=lf
+
+*.md   text eol=lf
+*.py   text eol=lf
+*.txt  text eol=lf
+*.yml  text eol=lf
+*.yaml text eol=lf
